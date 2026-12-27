@@ -1,0 +1,165 @@
+{
+ "paper_checks": {
+  "viscosity_20C_Pa_s (paper: 1e6 for all three)": {
+   "1": 1158195.6924721964,
+   "2": 1055516.9117660958,
+   "3": 908436.6125157841
+  },
+  "end_cure_270C (paper: fast nearly full, slower cures less)": {
+   "fast": 0.9750591635023446,
+   "medium": 0.8395790266383796,
+   "slow": 0.5779306768279967
+  }
+ },
+ "grid": 3780,
+ "screened_pass": 30,
+ "retested": 25,
+ "retest_pass": 1,
+ "cpk_misled": {
+  "flow": 3,
+  "cure": "medium",
+  "film": 24,
+  "force": 300,
+  "peak": 300,
+  "hold": 1.5,
+  "cpk_joint": 1.3471683402638492,
+  "cpk_cure": 11.300497130134016,
+  "cpk_fill": 2.1112800412554966,
+  "min_cpk": 1.3471683402638492,
+  "yield": 0.95675,
+  "uph": 782.608695652174,
+  "bond_s": 4.0,
+  "pass": false
+ },
+ "best_by_force": {
+  "300": {
+   "flow": 3,
+   "cure": "slow",
+   "film": 23,
+   "force": 300,
+   "peak": 300,
+   "hold": 1.4,
+   "cpk_joint": 10.873840618745964,
+   "cpk_cure": 1.4791103972246216,
+   "cpk_fill": 1.696047655629615,
+   "min_cpk": 1.4791103972246216,
+   "yield": 0.99975,
+   "uph": 800.0,
+   "bond_s": 3.9,
+   "pass": true
+  },
+  "400": {
+   "flow": 3,
+   "cure": "medium",
+   "film": 25,
+   "force": 400,
+   "peak": 300,
+   "hold": 0.3,
+   "cpk_joint": 4.815114381830752,
+   "cpk_cure": 2.12733555067765,
+   "cpk_fill": 2.5265124268813777,
+   "min_cpk": 2.12733555067765,
+   "yield": 0.9995,
+   "uph": 1058.8235294117646,
+   "bond_s": 2.8,
+   "pass": true
+  }
+ },
+ "same_recipe_other_cure": {
+  "fast": {
+   "cpk_joint": -0.05527505810101885,
+   "cpk_cure": 20.0,
+   "cpk_fill": 2.5265124268813777,
+   "min_cpk": -0.05527505810101885,
+   "yield": 0.1825,
+   "uph": 1058.8235294117646,
+   "bond_s": 2.8
+  },
+  "medium": {
+   "cpk_joint": 4.815114381830752,
+   "cpk_cure": 2.12733555067765,
+   "cpk_fill": 2.5265124268813777,
+   "min_cpk": 2.12733555067765,
+   "yield": 0.9995,
+   "uph": 1058.8235294117646,
+   "bond_s": 2.8
+  },
+  "slow": {
+   "cpk_joint": 5.54314881557034,
+   "cpk_cure": -0.8007241019321608,
+   "cpk_fill": 2.5265124268813777,
+   "min_cpk": -0.8007241019321608,
+   "yield": 0.00275,
+   "uph": 1058.8235294117646,
+   "bond_s": 2.8
+  }
+ },
+ "stack": {
+  "8": {
+   "layers": 8,
+   "yield_needed_per_bond": 0.9869162813660015,
+   "stack_yield_if_99pct": 0.9227446944279201,
+   "height_random_3sd": 6.0,
+   "height_bias": 4.0,
+   "cure_by_layer": [
+    0.35,
+    0.811,
+    0.897,
+    0.926,
+    0.938,
+    0.941,
+    0.934,
+    0.896
+   ],
+   "stacks_per_hour_per_head": 132.35294117647058
+  },
+  "12": {
+   "layers": 12,
+   "yield_needed_per_bond": 0.9912583890453033,
+   "stack_yield_if_99pct": 0.8863848717161292,
+   "height_random_3sd": 7.348469228349534,
+   "height_bias": 6.0,
+   "cure_by_layer": [
+    0.417,
+    0.829,
+    0.906,
+    0.934,
+    0.948,
+    0.956,
+    0.96,
+    0.962,
+    0.962,
+    0.958,
+    0.948,
+    0.908
+   ],
+   "stacks_per_hour_per_head": 88.23529411764706
+  },
+  "16": {
+   "layers": 16,
+   "yield_needed_per_bond": 0.9934366015836147,
+   "stack_yield_if_99pct": 0.8514577710948755,
+   "height_random_3sd": 8.485281374238571,
+   "height_bias": 8.0,
+   "cure_by_layer": [
+    0.476,
+    0.841,
+    0.912,
+    0.938,
+    0.952,
+    0.96,
+    0.965,
+    0.968,
+    0.971,
+    0.972,
+    0.972,
+    0.972,
+    0.969,
+    0.965,
+    0.953,
+    0.913
+   ],
+   "stacks_per_hour_per_head": 66.17647058823529
+  }
+ }
+}
